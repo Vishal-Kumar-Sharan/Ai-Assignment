@@ -153,3 +153,91 @@ Ethical Prompt Design Discussion:
 
 
 Simulated Customer Support Chatbot
+
+
+<img width="1480" height="1017" alt="image" src="https://github.com/user-attachments/assets/5238f327-0973-412b-93e2-5f4b86d1d26c" />
+
+
+Multi-Language Prompting
+
+
+<img width="882" height="1011" alt="image" src="https://github.com/user-attachments/assets/4b985fe3-ea1f-4167-8eae-815eef8458fa" />
+
+<img width="1473" height="1022" alt="image" src="https://github.com/user-attachments/assets/99f5ff2a-96b8-48e2-9268-5966224c1554" />
+
+
+<img width="845" height="852" alt="image" src="https://github.com/user-attachments/assets/b4ee54bf-ca39-4eb7-8fe1-e4973b1d08bd" />
+
+<img width="845" height="852" alt="image" src="https://github.com/user-attachments/assets/39cb9736-144d-4417-8ea9-ecd68f974761" />
+
+Review a curated set of different prompt types (e.g., for summarization, information extraction, paraphrasing, question answering) from a “Prompt Gallery.” For each prompt type, match it with a real-world task (e.g., summarizing a lecture note, extracting names from a project report). Test at least three prompt templates on an AI tool or by role-play (students simulate being the AI), with varied wording. Record the outcomes and discuss which prompt (or template) was most effective for each task, and explain why you think it worked best. Reflect on how changing small parts of a prompt can alter model response quality, completeness, or accuracy.
+
+
+<img width="917" height="536" alt="image" src="https://github.com/user-attachments/assets/65d38d29-4594-4ab6-8101-24c20867e5eb" />
+
+<img width="1457" height="1031" alt="image" src="https://github.com/user-attachments/assets/8d12367f-b874-4dc9-a130-5d13187e78cb" />
+
+
+Optimizing Solar Panel Placement on Campus Rooftops
+
+
+
+<img width="1453" height="1026" alt="image" src="https://github.com/user-attachments/assets/727e012e-a967-4fed-9b40-e6df490ee0aa" />
+
+<img width="1468" height="1035" alt="image" src="https://github.com/user-attachments/assets/52720199-49c4-4f3e-baad-28e3ad3e44bf" />
+
+<img width="1473" height="1020" alt="image" src="https://github.com/user-attachments/assets/6c2373b7-7dba-41e5-91d8-26684bbe0f5e" />
+
+<img width="1477" height="1015" alt="image" src="https://github.com/user-attachments/assets/2fe6a242-3263-49ed-86fe-9c41d5f2c6ce" />
+
+<img width="1472" height="992" alt="image" src="https://github.com/user-attachments/assets/6b403fd2-6e17-4105-a91f-d81b453cd608" />
+
+<img width="1458" height="1002" alt="image" src="https://github.com/user-attachments/assets/4032644c-702d-462a-bb04-7107e0ef4362" />
+
+<img width="1455" height="1007" alt="image" src="https://github.com/user-attachments/assets/ac62fa0a-50cf-4c3d-be6a-41c02c8f645b" />
+
+<img width="1486" height="1031" alt="image" src="https://github.com/user-attachments/assets/c019f57a-f340-46bc-b63a-07f6acebb8b9" />
+
+<img width="1472" height="1010" alt="image" src="https://github.com/user-attachments/assets/ad5b755b-bd73-4014-9c66-0282068a88c1" />
+v3
+
+
+<img width="1462" height="1010" alt="image" src="https://github.com/user-attachments/assets/bdceab25-c461-42d3-ba00-189119ecdca4" />
+
+<img width="1487" height="1046" alt="image" src="https://github.com/user-attachments/assets/cb15e37f-b3be-4a0b-9da9-0b441486c373" />
+
+<img width="1452" height="1016" alt="image" src="https://github.com/user-attachments/assets/a04757bc-770e-4424-8d4f-51bae8e3dd15" />
+
+<img width="1477" height="1006" alt="image" src="https://github.com/user-attachments/assets/9ec62dc8-0bd4-4c1a-8ca6-ba94f49fe697" />
+
+<img width="1446" height="1017" alt="image" src="https://github.com/user-attachments/assets/f8ef0ea4-6614-4949-92ec-e10c84598a78" />
+
+<img width="1457" height="1012" alt="image" src="https://github.com/user-attachments/assets/117bf44f-8dd1-4aec-b6b7-877fac62ef31" />
+
+<img width="1447" height="982" alt="image" src="https://github.com/user-attachments/assets/19049f61-e009-4173-bce2-2c6cfff0742e" />
+
+<img width="1466" height="1021" alt="image" src="https://github.com/user-attachments/assets/6d51d780-3b7e-4baa-a1bd-2f0c5b78744d" />
+
+<img width="1471" height="1028" alt="image" src="https://github.com/user-attachments/assets/c0646649-7274-4b77-9869-a353921dcbea" />
+
+<img width="1497" height="1027" alt="image" src="https://github.com/user-attachments/assets/d146689e-7806-4b57-bbb1-62de6181624d" />
+
+<img width="1472" height="1016" alt="image" src="https://github.com/user-attachments/assets/0453fa9e-8ff9-4c9a-871e-554ec8d1b1df" />
+
+<img width="1471" height="1005" alt="image" src="https://github.com/user-attachments/assets/77938e27-0632-4c73-ae00-6b13a415cd09" />
+
+<img width="1458" height="1037" alt="image" src="https://github.com/user-attachments/assets/271892de-b80e-4a16-b8fd-f7be39a45da7" />
+
+<img width="1465" height="1012" alt="image" src="https://github.com/user-attachments/assets/132f76c9-9ce5-48f6-b978-1495d2e5e0d3" />
+
+<img width="1452" height="1027" alt="image" src="https://github.com/user-attachments/assets/d94cb7ed-42cc-4b9b-874b-95c91762ad49" />
+
+<img width="1447" height="1010" alt="image" src="https://github.com/user-attachments/assets/d861adde-1855-4bee-b08b-5a3a8e1b300d" />
+
+<img width="1465" height="1037" alt="image" src="https://github.com/user-attachments/assets/a5a3ae9e-4eeb-4d79-b552-8e825b2d8d9d" />
+
+<img width="1472" height="1006" alt="image" src="https://github.com/user-attachments/assets/6b8e9178-3991-44fd-ad09-149e4d805955" />
+
+<img width="1466" height="1011" alt="image" src="https://github.com/user-attachments/assets/da913157-a5e1-4d9f-bcd6-8350044aaa48" />
+
+![Uploading image.png…]()
